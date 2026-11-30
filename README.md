@@ -2,10 +2,6 @@
 
 An end-to-end data science and supply chain intelligence platform designed to forecast retail product demand, detect sales anomalies, and segment products for optimized inventory management. This project was developed as part of a Data Science Internship to solve a real-world working capital and supply chain optimization problem.
 
-###  Live Links
-* **Interactive Dashboard:** [Insert your Streamlit Live Link here]
-* **Jupyter Notebook (Colab):** [Insert your Google Colab Link here]
-* **Executive Summary:** [Link to summary.pdf]
 
 ---
 
